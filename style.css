@@ -1,0 +1,321 @@
+/* ================= CONFIGURAÇÕES GERAIS ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #050816;
+    color:white;
+    line-height: 1.6;
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 90%;
+    margin: auto;
+
+    padding: 20px 0;
+}
+
+.logo {
+    color: #7fd3ff;
+    font-size: 1.5rem;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #7fd3ff;
+}
+
+#tema-btn {
+    background: #7fd3ff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 20px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+        url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1974&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-texto {
+    max-width: 800px;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+
+    color: #7fd3ff;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    background: #7fd3ff;
+    color: #000;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: scale(1.05);
+}
+
+
+/* ================= SEÇÕES ================= */
+
+.secao {
+    width: 90%;
+    margin: auto;
+
+    padding: 120px 0;
+}
+
+.secao h2 {
+    text-align: center;
+    font-size: 2.5rem;
+
+    margin-bottom: 50px;
+
+    color: #7fd3ff;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(10px);
+}
+
+.card p,
+.card li {
+    margin-bottom: 15px;
+}
+
+.card ul {
+    margin-left: 20px;
+}
+
+
+/* ================= PORTFÓLIO ================= */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 25px;
+}
+
+.projeto {
+    background: rgba(255,255,255,0.05);
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    transition: 0.3s;
+}
+
+.projeto:hover {
+    transform: translateY(-10px);
+}
+
+.projeto h3 {
+    margin-bottom: 15px;
+    color: #7fd3ff;
+}
+
+.projeto a {
+    display: inline-block;
+    margin-top: 15px;
+
+    color: #7fd3ff;
+}
+
+
+/* ================= FORMULÁRIO ================= */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input,
+textarea {
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 1rem;
+}
+
+textarea {
+    resize: none;
+    height: 150px;
+}
+
+form button {
+    padding: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #7fd3ff;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: scale(1.03);
+}
+
+#confirmacao {
+    margin-top: 20px;
+    color: #7fd3ff;
+    font-weight: bold;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    text-align: center;
+
+    padding: 30px;
+
+    background: #02040d;
+}
+
+
+/* ================= TEMA CLARO ================= */
+
+.light-mode {
+    background: #f4f4f4;
+    color: #111;
+}
+
+.light-mode .card,
+.light-mode .projeto {
+    background: white;
+}
+
+.light-mode header {
+    background: rgba(255,255,255,0.9);
+}
+
+.light-mode .menu a {
+    color: #111;
+}
+
+
+/* ================= RESPONSIVIDADE ================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .secao h2 {
+        font-size: 2rem;
+    }
+
+}
